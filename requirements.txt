@@ -1,5 +1,9 @@
 streamlit
 yfinance
 pandas
+numpy
 plotly
-openpyxl
+openai
+Pillow
+pytesseract
+requests
