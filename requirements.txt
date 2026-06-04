@@ -7,3 +7,4 @@ openai
 Pillow
 pytesseract
 requests
+openpyxl
